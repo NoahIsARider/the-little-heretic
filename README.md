@@ -1,5 +1,7 @@
 # The Little Heretic
 
+<img width="2172" height="724" alt="The Little Heretic_ Moonlit Village Lasanble" src="https://github.com/user-attachments/assets/b7911017-82a7-4c15-a183-226f85cc53e7" />
+
 A hand-painted 2D dark-fairytale cult builder. You are a small witch with a red hat, a talking book and thirty days to turn a village into your congregation.
 
 Built as a vertical slice: canvas engine, no framework, no build step. All art generated with Codex image generation and composited into a flat, thick-outline storybook style.
